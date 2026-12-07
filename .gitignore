@@ -1,0 +1,8 @@
+# OpenCode runtime traces
+.opencode/traces/
+
+# Python and local environment artifacts
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
