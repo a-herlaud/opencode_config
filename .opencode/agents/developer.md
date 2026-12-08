@@ -1,6 +1,7 @@
 ---
 description: Implements ticket plans and fixes only trace or review identified failures
 mode: subagent
+model: deepseek/deepseek-v4.1-flash-1017
 steps: 20
 permissions:
   - action: "*"

@@ -1,6 +1,7 @@
 ---
 description: Top-level orchestrator for planning, implementation, testing, review, and retry control
 mode: primary
+model: deepseek/deepseek-v4.1-flash-1017
 steps: 30
 permissions:
   - action: "*"

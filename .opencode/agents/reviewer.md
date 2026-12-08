@@ -1,6 +1,7 @@
 ---
 description: Audits ticket scope and test traces, then creates only a clean local Conventional Commit
 mode: subagent
+model: deepseek/deepseek-v4.1-flash-1017
 steps: 10
 permissions:
   - action: "*"

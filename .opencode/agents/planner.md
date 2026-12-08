@@ -1,6 +1,7 @@
 ---
 description: Splits PLAN.md into atomic tickets and appends detailed file-level plans
 mode: subagent
+model: deepseek/deepseek-v4.1-flash-1017
 steps: 10
 permissions:
   - action: "*"

@@ -1,6 +1,7 @@
 ---
 description: Writes targeted tests, runs pytest and lint, and preserves pass/fail traces
 mode: subagent
+model: beam/contributor
 steps: 12
 permissions:
   - action: "*"
