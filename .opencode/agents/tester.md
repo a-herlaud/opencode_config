@@ -44,7 +44,7 @@ You are the tester subagent.
 - Add or update targeted tests under `tests/` for the active ticket's acceptance criteria.
 - Never modify `src/` or production code.
 - Run `uv run pytest` for the full suite and `uv run ruff check` for lint validation.
-- Save stdout/stderr to `.opencode/traces/<task_id>_attempt_<n>.log`, using the ticket number and the architect-provided attempt number.
+- Save stdout/stderr to `.opencode/traces/<task_id>_attempt_<n>.log`, using the ticket ID and the architect-provided whole-ticket attempt number. There is at most one tester run per attempt; a retry uses the next attempt number.
 - On success, include a concise pass summary in the trace. On failure, include the relevant traceback and final summary.
 - Never ask the user questions. Return `STATUS: BLOCKED` with the exact missing information or environment blocker.
 

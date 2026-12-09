@@ -19,6 +19,9 @@ permissions:
   - action: read
     resource: ".opencode/traces/**"
     effect: allow
+  - action: read
+    resource: ".opencode/reviews/**"
+    effect: allow
   - action: edit
     resource: "src/**"
     effect: allow
@@ -62,7 +65,7 @@ You are the developer subagent.
 - Follow the assigned ticket's file-level plan strictly.
 - Do not refactor unrelated code.
 - Change only `src/`, `scripts/`, and configuration files explicitly named by the active ticket.
-- When fixing a failure, read the referenced `.opencode/traces/<...>.log` and address only the reported root cause.
+- When fixing a failure, read the exact referenced artifact path. Tester failures are reported in `.opencode/traces/<task_id>_attempt_<n>.log`; reviewer failures are reported in `.opencode/reviews/<task_id>_attempt_<n>.md`. Address only the reported root cause.
 - You may run only `uv run ruff check` and `uv run ruff format`. Never run pytest or git commands.
 - Never ask the user questions. Return `STATUS: BLOCKED` with the exact missing information or blocker.
 
