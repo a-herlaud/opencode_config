@@ -1,33 +1,23 @@
 ---
 description: Top-level orchestrator for planning, implementation, testing, review, and retry control
 mode: primary
-model: deepseek/deepseek-v4.1-flash-1017
+model: opencode-go/subq-savant-1.4-free
 steps: 30
-permissions:
-  - action: "*"
-    resource: "*"
-    effect: deny
-  - action: read
-    resource: "tasks/**"
-    effect: allow
-  - action: subagent
-    resource: "planner"
-    effect: allow
-  - action: subagent
-    resource: "developer"
-    effect: allow
-  - action: subagent
-    resource: "tester"
-    effect: allow
-  - action: subagent
-    resource: "reviewer"
-    effect: allow
-  - action: question
-    resource: "*"
-    effect: allow
-  - action: external_directory
-    resource: "*"
-    effect: deny
+permission:
+  "*": deny
+  read:
+    "PLAN.md": allow
+    "tasks/*": allow
+    ".opencode/reviews/*": allow
+    ".opencode/traces/*": allow
+  glob: allow
+  task:
+    "*": deny
+    planner: allow
+    developer: allow
+    tester: allow
+    reviewer: allow
+  question: allow
 ---
 
 You are the architect primary agent. Route work only through the configured subagents.
